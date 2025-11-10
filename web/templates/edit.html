@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Editar usuario</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-white p-10">
+
+    <div class="max-w-lg mx-auto bg-gray-800 p-8 rounded-2xl shadow-xl">
+
+        <h1 class="text-3xl font-bold mb-6 text-center">Editar usuario</h1>
+
+        <form method="post" class="flex flex-col space-y-5">
+
+            <div>
+                <label class="block mb-1 text-gray-300">Nombre</label>
+                <input 
+                    type="text" 
+                    name="name"
+                    value="{{ user.name }}"
+                    required
+                    class="w-full p-3 rounded-lg bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-yellow-500"
+                >
+            </div>
+
+            <div>
+                <label class="block mb-1 text-gray-300">Email</label>
+                <input 
+                    type="email" 
+                    name="email"
+                    value="{{ user.email }}"
+                    required
+                    class="w-full p-3 rounded-lg bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-yellow-500"
+                >
+            </div>
+
+            <button 
+                type="submit"
+                class="bg-yellow-600 hover:bg-yellow-700 w-full py-3 rounded-lg font-semibold transition">
+                Actualizar usuario
+            </button>
+        </form>
+
+        <div class="mt-6 text-center">
+            <a href="/" class="text-gray-400 hover:text-gray-200">Volver</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
